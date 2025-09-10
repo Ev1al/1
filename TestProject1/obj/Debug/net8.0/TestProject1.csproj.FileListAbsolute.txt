@@ -1,0 +1,5 @@
+H:\УП\4\4Form\TestProject1\obj\Debug\net8.0\TestProject1.csproj.AssemblyReference.cache
+H:\УП\4\4Form\TestProject1\obj\Debug\net8.0\TestProject1.GeneratedMSBuildEditorConfig.editorconfig
+H:\УП\4\4Form\TestProject1\obj\Debug\net8.0\TestProject1.AssemblyInfoInputs.cache
+H:\УП\4\4Form\TestProject1\obj\Debug\net8.0\TestProject1.AssemblyInfo.cs
+H:\УП\4\4Form\TestProject1\obj\Debug\net8.0\TestProject1.csproj.CoreCompileInputs.cache

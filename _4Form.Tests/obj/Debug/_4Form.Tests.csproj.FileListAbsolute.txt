@@ -1,0 +1,4 @@
+H:\УП\4\4Form\_4Form.Tests\obj\Debug\_4Form.Tests.csproj.AssemblyReference.cache
+H:\УП\4\4Form\_4Form.Tests\obj\Debug\_4Form.Tests.Properties.Resources.resources
+H:\УП\4\4Form\_4Form.Tests\obj\Debug\_4Form.Tests.csproj.GenerateResource.cache
+H:\УП\4\4Form\_4Form.Tests\obj\Debug\_4Form.Tests.csproj.CoreCompileInputs.cache

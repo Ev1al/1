@@ -1,0 +1,13 @@
+H:\УП\4\4Form\4Form\bin\Debug\4Form.exe.config
+H:\УП\4\4Form\4Form\bin\Debug\4Form.exe
+H:\УП\4\4Form\4Form\bin\Debug\4Form.pdb
+H:\УП\4\4Form\4Form\obj\Debug\4Form.csproj.AssemblyReference.cache
+H:\УП\4\4Form\4Form\obj\Debug\_4Form.Form1.resources
+H:\УП\4\4Form\4Form\obj\Debug\_4Form.Form2.resources
+H:\УП\4\4Form\4Form\obj\Debug\_4Form.Form3.resources
+H:\УП\4\4Form\4Form\obj\Debug\_4Form.Form4.resources
+H:\УП\4\4Form\4Form\obj\Debug\_4Form.Properties.Resources.resources
+H:\УП\4\4Form\4Form\obj\Debug\4Form.csproj.GenerateResource.cache
+H:\УП\4\4Form\4Form\obj\Debug\4Form.csproj.CoreCompileInputs.cache
+H:\УП\4\4Form\4Form\obj\Debug\4Form.exe
+H:\УП\4\4Form\4Form\obj\Debug\4Form.pdb
